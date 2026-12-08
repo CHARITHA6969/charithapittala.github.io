@@ -59,6 +59,7 @@ h1 em, .approach-copy h2 em { color: var(--mint); font-style: normal; }
 h2 { margin: 0; font-size: clamp(30px, 4vw, 43px); letter-spacing: -.045em; line-height: 1.12; }
 .section-note { max-width: 390px; margin: 0 0 3px; color: var(--muted); font-size: 13px; line-height: 1.75; }
 .project-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 15px; }
+.project-grid > .project-card:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 0; }
 .project-card { min-height: 315px; display: flex; flex-direction: column; padding: 27px; background: linear-gradient(145deg, rgba(21,43,57,.92), rgba(15,31,44,.95)); border: 1px solid var(--line); border-radius: 8px; }
 .project-card:hover { border-color: rgba(80,214,196,.48); transform: translateY(-2px); transition: .2s ease; }
 .project-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }.project-number { color: #78929e; font-size: 9px; letter-spacing: .16em; font-weight: 700; }

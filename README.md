@@ -1,6 +1,6 @@
 # Charitha Pittala — Portfolio
 
-Personal engineering portfolio covering applied AI, machine learning systems, backend engineering, and Edge AI.
+Personal engineering portfolio covering LLM applications, RAG, evaluation, and data pipelines.
 
 [![Deploy portfolio to GitHub Pages](https://github.com/CHARITHA6969/charithapittala.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/CHARITHA6969/charithapittala.github.io/actions/workflows/pages.yml)
 
@@ -13,8 +13,8 @@ The live website is available at:
 ## What's included
 
 - Responsive homepage with a custom visual identity.
-- Selected project cards for GradeFlow, Neurotrial, Edge AI retail architecture, and Enterprise Claims QA.
-- Technical focus areas across AI, ML systems, edge inference, backend engineering, and cloud delivery.
+- Selected project cards for Neurotrial, GradeFlow, and a retail event-correlation prototype.
+- Technical focus areas: LLM applications and retrieval, grounding and evaluation, data pipelines, and backend engineering.
 - Clear project maturity labels distinguishing active prototypes, architecture concepts, and project experience.
 - Accessible navigation, reduced-motion support, metadata for link previews, and a custom SVG favicon.
 

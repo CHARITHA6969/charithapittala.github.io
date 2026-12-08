@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1420">
-  <meta name="description" content="Charitha Pittala — AI engineering, machine learning systems, backend development, and Edge AI.">
+  <meta name="description" content="Charitha Pittala — AI engineer building source-grounded LLM applications, RAG pipelines, and reliable data workflows.">
   <meta property="og:title" content="Charitha Pittala | AI Engineer">
-  <meta property="og:description" content="AI engineering, ML systems, backend development, and Edge AI.">
+  <meta property="og:description" content="Source-grounded LLM applications, RAG, evaluation, and reliable data pipelines.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://charitha6969.github.io/charithapittala.github.io/">
   <link rel="canonical" href="https://charitha6969.github.io/charithapittala.github.io/">
@@ -29,15 +29,15 @@
   <main id="main">
     <section class="hero section-shell" id="top">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> AI ENGINEERING · ML SYSTEMS · EDGE AI</p>
+        <p class="eyebrow"><span class="status-dot"></span> AI ENGINEERING · LLM APPLICATIONS · DATA PIPELINES</p>
         <h1>Building intelligent systems that work <em>in the real world.</em></h1>
-        <p class="hero-intro">I'm Charitha Pittala. I work across applied AI, backend engineering, machine learning systems, and edge computer vision—turning technical ideas into useful, testable software.</p>
+        <p class="hero-intro">I'm Charitha Pittala. I'm an AI Engineer at Second Nature, building RAG pipelines, document extraction, and the data-quality checks that make LLM applications dependable. Previously a Machine Learning Engineer at Infosys.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
           <a class="text-link" href="mailto:charitha696969@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-meta">
-          <span>Python</span><i></i><span>FastAPI</span><i></i><span>PyTorch</span><i></i><span>Computer Vision</span>
+          <span>Python</span><i></i><span>FastAPI</span><i></i><span>Claude API</span><i></i><span>RAG</span><i></i><span>SQL</span>
         </div>
       </div>
       <div class="hero-art" aria-label="Abstract technical illustration of connected AI systems">
@@ -45,7 +45,7 @@
         <div class="core"><span>AI</span><small>SYSTEMS</small></div>
         <div class="node node-a"><b>01</b><span>MODEL</span></div>
         <div class="node node-b"><b>02</b><span>DATA</span></div>
-        <div class="node node-c"><b>03</b><span>EDGE</span></div>
+        <div class="node node-c"><b>03</b><span>EVALS</span></div>
         <div class="trace trace-a"></div><div class="trace trace-b"></div><div class="trace trace-c"></div>
       </div>
     </section>
@@ -64,7 +64,18 @@
 
       <div class="project-grid">
         <article class="project-card project-featured">
-          <div class="project-top"><span class="project-number">01 / FULL-STACK</span><span class="tag tag-live">Active prototype</span></div>
+          <div class="project-top"><span class="project-number">01 / LLM APPLICATION</span><span class="tag tag-live">Active prototype</span></div>
+          <h3>Neurotrial</h3>
+          <p class="project-summary">A research assistant prototype for ingesting scientific documents, retrieving relevant passages, and returning source-cited analysis.</p>
+          <div class="project-detail">
+            <div><b>Built with</b><span>React · FastAPI · Python · SQLAlchemy · Claude API</span></div>
+            <div><b>Engineering</b><span>PDF/text extraction, chunking, BM25-style lexical retrieval, source-label validation, citation metadata and server-side credentials.</span></div>
+          </div>
+          <a class="card-link" href="https://github.com/CHARITHA6969/neurotrial">Explore repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">02 / FULL-STACK</span><span class="tag tag-live">Active prototype</span></div>
           <h3>GradeFlow</h3>
           <p class="project-summary">A rubric-first assessment workflow connecting instructors and students through authenticated APIs and persistent submissions.</p>
           <div class="project-detail">
@@ -75,50 +86,29 @@
         </article>
 
         <article class="project-card">
-          <div class="project-top"><span class="project-number">02 / AI RESEARCH</span><span class="tag tag-live">Active prototype</span></div>
-          <h3>Neurotrial</h3>
-          <p class="project-summary">A research assistant prototype for ingesting scientific documents, retrieving relevant passages, and returning source-cited analysis.</p>
+          <div class="project-top"><span class="project-number">03 / EVENT DATA</span><span class="tag tag-concept">Side exploration</span></div>
+          <h3>Retail Event Correlator</h3>
+          <p class="project-summary">A runnable Python prototype that correlates synthetic camera, RFID, and shelf-sensor events into candidates for human review, with design notes.</p>
           <div class="project-detail">
-            <div><b>Built with</b><span>React · FastAPI · Python · SQLAlchemy · Anthropic API</span></div>
-            <div><b>Engineering</b><span>PDF/text extraction, chunking, BM25-style lexical retrieval, source-label validation, citation metadata and server-side credentials.</span></div>
-          </div>
-          <a class="card-link" href="https://github.com/CHARITHA6969/neurotrial">Explore repository <span aria-hidden="true">↗</span></a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top"><span class="project-number">03 / EDGE AI</span><span class="tag tag-concept">Architecture concept</span></div>
-          <h3>Vision-Based Retail Shrink Prevention</h3>
-          <p class="project-summary">An edge-perception and sensor-fusion design, accompanied by a runnable synthetic Python event correlator that turns overlapping sensor signals into human-review candidates.</p>
-          <div class="project-detail">
-            <div><b>Technical areas</b><span>Computer vision · Edge inference · TensorRT · OpenVINO · RFID · POS</span></div>
+            <div><b>Built with</b><span>Python · pytest · GitHub Actions</span></div>
             <div><b>Engineering</b><span>Event-window correlation, duplicate detection, timezone-aware timestamps, deterministic candidate IDs, unit tests and human-review safeguards.</span></div>
           </div>
-          <a class="card-link" href="https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/vision-based-retail-shrink-prevention.md">Read architecture case study <span aria-hidden="true">↗</span></a><a class="card-link" href="https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/retail_event_correlator.py">Inspect Python correlator <span aria-hidden="true">↗</span></a><span class="card-footnote">Synthetic prototype only · not deployed or field-validated.</span>
+          <a class="card-link" href="https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/vision-based-retail-shrink-prevention.md">Read design notes <span aria-hidden="true">↗</span></a><a class="card-link" href="https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/retail_event_correlator.py">Inspect Python correlator <span aria-hidden="true">↗</span></a><span class="card-footnote">Synthetic prototype only · not deployed or field-validated.</span>
         </article>
 
-        <article class="project-card">
-          <div class="project-top"><span class="project-number">04 / DOCUMENT AI</span><span class="tag tag-experience">Project work</span></div>
-          <h3>Enterprise Claims QA</h3>
-          <p class="project-summary">A retrieval-grounded question-answering workflow for enterprise claims documents, focused on traceable responses and efficient model serving.</p>
-          <div class="project-detail">
-            <div><b>Technical areas</b><span>Python · RAG · FAISS · Pinecone · LoRA/QLoRA · Azure ML</span></div>
-            <div><b>Engineering</b><span>Document ingestion, retrieval quality, source-grounded answers and deployment workflows.</span></div>
-          </div>
-          <span class="card-footnote">Project experience; public demo repository is not currently linked.</span>
-        </article>
       </div>
     </section>
 
     <section class="focus-section" id="focus">
       <div class="section-shell">
         <div class="section-heading light-heading">
-          <div><p class="eyebrow">ENGINEERING FOCUS</p><h2>Across the AI stack.</h2></div>
-          <p class="section-note">I enjoy working across layers—from model behaviour and data pipelines to APIs, deployment, and real-time edge workloads.</p>
+          <div><p class="eyebrow">ENGINEERING FOCUS</p><h2>Where I spend my time.</h2></div>
+          <p class="section-note">From the data feeding an LLM application to the checks that tell you whether its answers can be trusted.</p>
         </div>
         <div class="focus-grid">
-          <article><span class="focus-index">01</span><h3>Applied AI & retrieval</h3><p>LLM applications, RAG, document intelligence, embeddings, structured outputs, and evaluation.</p><div class="skill-list">RAG <i>·</i> LLMs <i>·</i> Embeddings <i>·</i> Evaluation</div></article>
-          <article><span class="focus-index">02</span><h3>ML systems & inference</h3><p>Model development, serving, quantization, runtime optimization, profiling, and reproducible benchmarks.</p><div class="skill-list">PyTorch <i>·</i> TensorFlow <i>·</i> TensorRT <i>·</i> OpenVINO</div></article>
-          <article><span class="focus-index">03</span><h3>Edge AI & computer vision</h3><p>Real-time perception, object detection, tracking, sensor fusion, and event-driven edge-to-cloud workflows.</p><div class="skill-list">Computer Vision <i>·</i> Edge Inference <i>·</i> Sensor Fusion</div></article>
+          <article><span class="focus-index">01</span><h3>LLM applications & retrieval</h3><p>RAG pipelines, embeddings and vector databases, document extraction and classification, structured outputs.</p><div class="skill-list">Claude API <i>·</i> RAG <i>·</i> Embeddings <i>·</i> Vector DBs</div></article>
+          <article><span class="focus-index">02</span><h3>Grounding & evaluation</h3><p>Source citations that can be checked, faithfulness and context precision/recall metrics, and tests that catch unsupported answers.</p><div class="skill-list">Citations <i>·</i> RAG metrics <i>·</i> pytest</div></article>
+          <article><span class="focus-index">03</span><h3>Data pipelines & quality</h3><p>Ingestion, transformation, and validation of enterprise data, with root-cause analysis when runs fail.</p><div class="skill-list">SQL <i>·</i> dbt <i>·</i> Snowflake <i>·</i> Kafka</div></article>
           <article><span class="focus-index">04</span><h3>Backend & platform</h3><p>Reliable APIs, data models, authentication, containerized services, automation, and cloud deployment.</p><div class="skill-list">Python <i>·</i> FastAPI <i>·</i> PostgreSQL <i>·</i> Docker</div></article>
         </div>
       </div>
@@ -139,7 +129,7 @@
 
     <section class="contact-section">
       <div class="section-shell contact-inner">
-        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have a good problem<br>to solve?</h2><p>I'm interested in AI engineering, ML systems, backend development, and Edge AI opportunities.</p></div>
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have a good problem<br>to solve?</h2><p>I'm interested in AI engineering roles building LLM applications, RAG, and evaluation.</p></div>
         <div class="contact-links">
           <a href="mailto:charitha696969@gmail.com">charitha696969@gmail.com <span aria-hidden="true">↗</span></a>
           <a href="https://github.com/CHARITHA6969">GitHub profile <span aria-hidden="true">↗</span></a>
@@ -148,7 +138,7 @@
     </section>
   </main>
 
-  <footer class="site-footer section-shell"><span>© <span id="year">2026</span> Charitha Pittala</span><span>AI Engineering · ML Systems · Edge AI</span><a href="#top">Back to top ↑</a></footer>
+  <footer class="site-footer section-shell"><span>© <span id="year">2026</span> Charitha Pittala</span><span>AI Engineering · LLM Applications · Data Pipelines</span><a href="#top">Back to top ↑</a></footer>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
